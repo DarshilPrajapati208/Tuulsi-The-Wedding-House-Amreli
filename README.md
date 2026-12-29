@@ -1,4 +1,4 @@
-# Tuulsi The Wedding House — Amreli.
+# Tuulsi The Wedding House — Amreli
 
 Official web storefront and rental booking application for **Tuulsi The Wedding House** (`@tuulsi_the_wedding_house`) in **Amreli, Gujarat** — offering premium men's and kids' wedding outfits on rent with custom in-store fitting and an AI Wedding Stylist.
 
@@ -125,3 +125,5 @@ Target Worker URL: `https://tuulsi-the-wedding-house-amreli.daqviro97.workers.de
 - **Phone / WhatsApp**: `+91 63570 16751`
 - **Instagram**: [@tuulsi_the_wedding_house](https://www.instagram.com/tuulsi_the_wedding_house/)
 - **Hours**: 10:30 AM – 8:30 PM · Open All Days
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
